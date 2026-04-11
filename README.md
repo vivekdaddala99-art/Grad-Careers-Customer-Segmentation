@@ -67,21 +67,6 @@ Tools & Skills Demonstrated
 - Business Intelligence — Translating data patterns into actionable marketing and product strategy
 
 
-#Repository Structure
-
-```
-├── README.md
-├── GradCareers_Segmentation.pbix   # Power BI dashboard file
-└── screenshots/
-    ├── dashboard_overview.png
-    ├── high_value_segment.png
-    └── regional_breakdown.png
-
-🚀 How to View the Dashboard
-
-1. Download the `.pbix` file from this repository
-2. Open with Power BI Desktop (free download from Microsoft)
-3. Use the state and segment slicers to explore regional breakdowns interactively
 
 
 Author
