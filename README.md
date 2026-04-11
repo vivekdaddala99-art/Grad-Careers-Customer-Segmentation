@@ -71,6 +71,5 @@ Tools & Skills Demonstrated
 
 Author
 
-[Vivek Daddala]
-Master of Business Analytics — Deakin University
-[LinkedIn Profile URL] | [Email]
+Vivek Daddala
+
