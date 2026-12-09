@@ -1,7 +1,8 @@
 Grad Careers — Customer Segmentation & Sales Analysis
+<img width="754" height="420" alt="Dashboard" src="https://github.com/user-attachments/assets/1879fe2b-9f21-466d-aa91-25d6c23ec89c" />
+
+
 Tool:Power BI | Domain: Ed-Tech / Career Services | Focus: Customer Value Segmentation & Regional Sales Strategy
-
-
 Project Overview
 
 This Power BI dashboard analyses customer purchasing behaviour and sales performance for **Grad Careers**, a career services provider offering mentoring, resume writing, LinkedIn profile optimisation, and interview preparation services.
